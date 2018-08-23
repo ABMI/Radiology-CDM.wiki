@@ -1,6 +1,6 @@
 ***Radiology Common Data Model Specifications***
 
-<br>*Authors: Neon K.I.D*
+<br>*Authors: Kwang Soo Jeong*
 <br>*23 August 2018*
 
 Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiology CDM that is not yet complete. It may occur frequently in the future, and please use it for reference purposes.
