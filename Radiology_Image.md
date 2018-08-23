@@ -1,3 +1,5 @@
+The Radiology_Image table is a table in which the following information extracted from the header in the DICOM file is stored.
+
 Field|Required|Type|Description
 :------------------------------|:--------|:--------------|:-----------------------------------------------
 |Image_ID|Yes|INT|A unique identifier for image (Primary Key).|
