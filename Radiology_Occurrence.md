@@ -20,3 +20,5 @@ Field|Required|Type|Description
 |Image_exposure_time|No|float|The duration of exposure to the radiation.|
 |Radiology_dirpath|Yes|varchar(255)|Path where the image is stored in the local drive.|
 |Visit_occurrence_id|No|INT|A foreign key to the visit in the VISIT table during which the Condition was determined (diagnosed).|
+
+* In the case of Radiology_protocol_concept_id, we will create phase_concept table separately later and use it as a foreign key.
