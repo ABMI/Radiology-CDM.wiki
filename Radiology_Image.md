@@ -4,7 +4,7 @@ Field|Required|Type|Description
 :------------------------------|:--------|:--------------|:-----------------------------------------------
 |Image_ID|Yes|INT|A unique identifier for image (Primary Key).|
 |Source_ID|Yes|varchar(128)|A Dicom file Image ID|
-|Radiology_occurrence_ID|No|varchar(255)|A foreign key identifier that refers to the radiology occurrence|
+|Radiology_occurrence_ID|No|INT|A foreign key identifier that refers to the radiology occurrence|
 |Person_ID|Yes|INT|A foreign key identifier to the Person for whom the patient is scanned by imaging device. The demographic details of that Person are stored in the PERSON table.|
 |Person_orientation_concept|No|varchar(3)|A foreign key to the predefined Concept identifier in the Standardized Vocablularies reflecting the type of source data from which the patient orientation is scanned <p>(reference to figure and patient orientation information) <p> figure <br />(http://dicom.nema.org/medical/dicom/current/output/html/figures/PS3.3_C.7.3.1.1.2-1.svg) <p>patient orientation information(https://www.dabsoft.ch/dicom/3/C.7.6.1.1.1/)|
 |Image_type|Yes|varchar(255)|Image-specific attributes (e.g. ORIGINAL, DERIVED).|
