@@ -1,3 +1,4 @@
+![Radiology CDM ERD](https://github.com/NEONKID/RCDM-ETL/blob/develop/Radiology_CDM.svg)
 ***Radiology Common Data Model Specifications***
 
 <br>*Authors: Seng Chan You, Kwang Soo Jeong*
