@@ -2,10 +2,10 @@ The Radiology_Occurrence table is a collection of information gathered from only
 
 Field|Required|Type|Description
 :------------------------------|:--------|:--------------|:-----------------------------------------------
-|Radiology_occurrence_ID|Yes|INT|A unique identifier for radiology process (Primary Key).|
+|Radiology_occurrence_ID|Yes|BIGINT|A unique identifier for radiology process (Primary Key).|
 |Radiology_occurrence_date|Yes|DATE|The date of image data scan.|
 |Radiology_occurrence_datetime|No|DATETIME|The date and time of image data scan|
-|Person_ID|Yes|INT|A foreign key identifier to the Person who is experiencing the condition. The demographic details of that Person are stored in the PERSON table.|
+|Person_ID|Yes|BIGINT|A foreign key identifier to the Person who is experiencing the condition. The demographic details of that Person are stored in the PERSON table.|
 |Condition_occurrence_id|No|INT|A foreign key identifier that refers to the condtion of indication of image in condition_occurence table if it exists.|
 |Device_concept_id|Yes|INT|A foreign key identifier that referes to the diagnostic imaging devie defined in the CDM.|
 |Radiology_modality_concept|Yes|varchar(5)|A foreign key identifier that refers to the image modality (eg, CT, X-ray, MRI, PET-CT) Information|
