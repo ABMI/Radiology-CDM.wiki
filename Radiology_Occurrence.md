@@ -7,7 +7,7 @@ Field|Required|Type|Description
 |Radiology_occurrence_datetime|No|DATETIME|The date and time of image data scan|
 |Person_ID|Yes|BIGINT|A foreign key identifier to the Person who is experiencing the condition. The demographic details of that Person are stored in the PERSON table.|
 |Condition_occurrence_id|No|INT|A foreign key identifier that refers to the condtion of indication of image in condition_occurence table if it exists.|
-|Device_concept_id|Yes|INT|A foreign key identifier that referes to the diagnostic imaging devie defined in the CDM.|
+|Device_concept_id|Yes|BIGINT|A foreign key identifier that referes to the diagnostic imaging devie defined in the CDM.|
 |Radiology_modality_concept|Yes|varchar(5)|A foreign key identifier that refers to the image modality (eg, CT, X-ray, MRI, PET-CT) Information|
 |Person_orientation_concept|No|varchar(10)|A foreign key to the predefined Concept identifier in the Standardized Vocablularies reflecting the type of source data from which the patient orientation is scanned <br />(reference: figure(http://dicom.nema.org/medical/dicom/current/output/html/figures/PS3.3_C.7.3.1.1.2-1.svg) <p>patient orientation information( https://www.dabsoft.ch/dicom/3/C.7.6.1.1.1/) )|
 |Radiology_protocol_concept_id|Yes|varchar(64)|A foreign key to the predefined Concept identifier in the Standardized Vocablularies reflecting the type of source data about image process information.<br /> (eg.,non-contrast brain CT, contrast brain CT,  brain angio CT).|
