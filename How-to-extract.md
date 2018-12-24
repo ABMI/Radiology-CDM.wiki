@@ -1,4 +1,4 @@
-# Extraction Sequence
+## Extraction Sequence
 1. Use the DcmFileModule class to extract metadata from a DICOM image file into an RDS file
 
    ```R
