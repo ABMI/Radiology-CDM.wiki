@@ -31,7 +31,7 @@
    # Get Radiology_Image table
    img <- RDB$createRadiologyImage(data = data)
    ```
-   ![tutorial-rds](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-rcdm.gif)
+   ![tutorial-rcdm](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-rcdm.gif)
 
 3. Loads data from the RDS file into the RDBMS. (Using DBMSIO Class. ***Option A***)
 
