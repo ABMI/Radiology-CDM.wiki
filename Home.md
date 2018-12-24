@@ -12,3 +12,8 @@ Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiolog
 <br>
 <br>[Radiology_Image](wiki/Radiology_Image)
 <br>[Radiology_Occurrence](wiki/Radiology_Occurrence)
+
+**ETL Guide**
+<br>
+<br>[How to install](wiki/How-to-install)
+<br>[How to extraction](wiki/How-to-extract)
