@@ -10,9 +10,9 @@ Field|Required|Type|Description
 |Radiology_phase_concept|No|VARCHAR(32)|A date to indicate when the Cohort was initiated in the COHORT table|
 |Image_no|Yes|INT|Number of image in phase.|
 |Phase_total_no|Yes|varchar(128)|total number of phase.|
-|Image_resolution_Rows|No|varchar(255)|Rows resolution of image data.|
+|Image_resolution_Rows|Yes|INT|Rows resolution of image data.|
 |Image_resolution_Columns|Yes|INT|Columns resolution of image data.|
-|Image_Window_Level_Center|No|INT|window level in image center.|
+|Image_Window_Level_Center|Yes|varchar(255)|window level in image center.|
 |Image_Window_Level_Width|Yes|varchar(255)|window level in image width.|
 |Image_slice_thickness|No|float|unit of slice thickness.|
 |Image_filepath|No|varchar(255)|ID for image storage path(management separate file paths by this ID)|
