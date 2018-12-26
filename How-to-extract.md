@@ -1,7 +1,7 @@
 # Extraction Sequence
 Use the library function to include the RadDB package.
 ```R
-library(RadDB)
+library(RadETL)
 ```
 
 1. Use the DcmFileModule class to extract metadata from a DICOM image file into an RDS file
