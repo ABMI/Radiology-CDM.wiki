@@ -52,6 +52,7 @@
    db$insertDB(dbS = databaseSchema, df = df)
    db$finalize()
    ```
+   ![tutorial-db](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-db.gif)
 
 4. Loads data from the RDS file into the RDBMS. (Using DatabaseConnector and SqlRender, ***Option B***)
 
