@@ -1,5 +1,5 @@
 # Extraction Sequence
-Use the library function to include the RadDB package.
+Use the library function to include the RadETL package.
 ```R
 library(RadETL)
 ```
