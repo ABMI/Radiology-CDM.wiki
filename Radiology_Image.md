@@ -5,15 +5,15 @@ Field|Required|Type|Description
 |Image_ID|Yes|BIGINT|A unique identifier for image (Primary Key).|
 |Radiology_occurrence_ID|No|BIGINT|A foreign key identifier that refers to the radiology occurrence|
 |Person_ID|Yes|BIGINT|A foreign key identifier to the Person for whom the patient is scanned by imaging device. The demographic details of that Person are stored in the PERSON table.|
-|Person_orientation_concept|No|varchar(3)|A foreign key to the predefined Concept identifier in the Standardized Vocablularies reflecting the type of source data from which the patient orientation is scanned <p>(reference to figure and patient orientation information) <p> figure <br />(http://dicom.nema.org/medical/dicom/current/output/html/figures/PS3.3_C.7.3.1.1.2-1.svg) <p>patient orientation information(https://www.dabsoft.ch/dicom/3/C.7.6.1.1.1/)|
+|Person_orientation_concept|No|varchar(255)|A foreign key to the predefined Concept identifier in the Standardized Vocablularies reflecting the type of source data from which the patient orientation is scanned <p>(reference to figure and patient orientation information) <p> figure <br />(http://dicom.nema.org/medical/dicom/current/output/html/figures/PS3.3_C.7.3.1.1.2-1.svg) <p>patient orientation information(https://www.dabsoft.ch/dicom/3/C.7.6.1.1.1/)|
 |Image_type|Yes|varchar(255)|Image-specific attributes (e.g. ORIGINAL, DERIVED).|
-|Radiology_phase_concept|No|VARCHAR(32)|A date to indicate when the Cohort was initiated in the COHORT table|
+|Radiology_phase_concept|No|varchar(255)|A date to indicate when the Cohort was initiated in the COHORT table|
 |Image_no|Yes|INT|Number of image in phase.|
-|Phase_total_no|Yes|varchar(128)|total number of phase.|
+|Phase_total_no|Yes|INT|total number of phase.|
 |Image_resolution_Rows|Yes|INT|Rows resolution of image data.|
 |Image_resolution_Columns|Yes|INT|Columns resolution of image data.|
-|Image_Window_Level_Center|Yes|varchar(255)|window level in image center.|
-|Image_Window_Level_Width|Yes|varchar(255)|window level in image width.|
+|Image_Window_Level_Center|No|varchar(255)|window level in image center.|
+|Image_Window_Level_Width|No|varchar(255)|window level in image width.|
 |Image_slice_thickness|No|float|unit of slice thickness.|
 |Image_filepath|No|varchar(255)|ID for image storage path(management separate file paths by this ID)|
 
