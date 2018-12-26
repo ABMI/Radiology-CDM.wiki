@@ -4,7 +4,10 @@
    ```R
    # Example
    DFM <- DcmFileModule$new(path, savePathRoot, core)
-   DFM$dcmToRDS(rootPathCount = 4, verbose = FALSE)
+   res <- DFM$dcmToRDS(rootPathCount = 4, verbose = FALSE)
+
+   # If you want to see the saving status..
+   View(res)  # List
    ```
    ![tutorial-rds](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-rds.gif)
 
