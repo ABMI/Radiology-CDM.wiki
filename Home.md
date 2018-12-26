@@ -8,7 +8,7 @@ Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiolog
 
 # Table of Contents 
 
-**Radiology_CDM**
+**Radiology CDM**
 <br>
 <br>[Radiology_Image](wiki/Radiology_Image)
 <br>[Radiology_Occurrence](wiki/Radiology_Occurrence)
