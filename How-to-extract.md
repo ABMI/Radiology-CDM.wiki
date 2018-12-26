@@ -3,7 +3,7 @@
 
    ```R
    # Example
-   DFM <- DcmFileModule$new(path, savePathRoot)
+   DFM <- DcmFileModule$new(path, savePathRoot, core)
    DFM$dcmToRDS(rootPathCount = 4, verbose = FALSE)
    ```
    ![tutorial-rds](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-rds.gif)
