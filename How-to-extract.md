@@ -49,7 +49,7 @@
    db <- DBMSIO$new(server = server, user = user, pw = pw, dbms = dbms)
    
    # df is radiology Data frame,,
-   db$insertDB(dbS = databaseSchema, df = df)
+   db$insertDB(dbS = databaseSchema, data = df)
    db$finalize()
    ```
    ![tutorial-db](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-db.gif)
