@@ -5,7 +5,7 @@ This package uses OHDSI's DatabaseConnector, oro.dicom package, and so on. In ad
 ```
 devtools, dplyr, oro.dicom, rapportools, oro.nifti, DatabaseConnector, SqlRender, R6, stringr, parallel, doSNOW
 ```
-The DatabaseConnector package in this package should not be used with CRAN. The CRAN package **will not support BIGINT, DATETIME, etc.** because it has an older version of DatabaseConnector.
+The DatabaseConnector package in this package should not be used with CRAN. The CRAN package **will not support BIGINT** because it has an older version of DatabaseConnector.
 
 ```R
 install_github('OHDSI/DatabaseConnector')
