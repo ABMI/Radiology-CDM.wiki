@@ -7,7 +7,7 @@ devtools, dplyr, oro.dicom, rapportools, oro.nifti, DatabaseConnector, SqlRender
 ```
 
 ## How to install
-![install_RCDM](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-install.gif)
+![install_RCDM](https://github.com/OHDSI/Radiology-CDM/blob/master/images/tutorial/tutorial-install.gif)
 
 ```R
 install_github("OHDSI/Radiology-CDM")
