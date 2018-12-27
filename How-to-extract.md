@@ -14,7 +14,7 @@ library(RadETL)
    # If you want to see the saving status..
    View(res)  # List
    ```
-   ![tutorial-rds](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-rds.gif)
+   ![tutorial-rds](https://github.com/OHDSI/Radiology-CDM/blob/master/images/tutorial/tutorial-rds.gif)
 
 2. Read the extracted metadata RDS file using the Radiology CDM generation function. 
    (Using createRadiology family function)
@@ -39,7 +39,7 @@ library(RadETL)
    # Get Radiology_Image table
    img <- RDB$createRadiologyImage(data = data)
    ```
-   ![tutorial-rcdm](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-rcdm.gif)
+   ![tutorial-rcdm](https://github.com/OHDSI/Radiology-CDM/blob/master/images/tutorial/tutorial-rcdm.gif)
 
 3. Loads data from the RDS file into the RDBMS. (Using DBMSIO Class. ***Option A***)
 
@@ -57,7 +57,7 @@ library(RadETL)
    db$insertDB(dbS = databaseSchema, data = df)
    db$finalize()
    ```
-   ![tutorial-db](https://github.com/OHDSI/Radiology-CDM/blob/develop/images/tutorial/tutorial-db.gif)
+   ![tutorial-db](https://github.com/OHDSI/Radiology-CDM/blob/master/images/tutorial/tutorial-db.gif)
 
 4. Loads data from the RDS file into the RDBMS. (Using DatabaseConnector and SqlRender, ***Option B***)
 
