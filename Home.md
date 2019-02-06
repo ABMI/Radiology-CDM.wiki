@@ -25,3 +25,7 @@ Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiolog
 **Example Application**
 <br>
 <br>[RCDMViewer](https://github.com/NEONKID/RCDMViewer)
+
+**Example Research**
+<br>
+<br>[RadiologyFeatureExtraction](https://github.com/NEONKID/RadiologyFeatureExtraction)
