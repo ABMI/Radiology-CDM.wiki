@@ -28,6 +28,6 @@ Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiolog
 
 <br />
 
-**Example Research**
+**Example Learning**
 <br>
 <br>[RadiologyFeatureExtraction](https://github.com/ABMI/RadiologyFeatureExtraction)
