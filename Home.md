@@ -33,6 +33,6 @@ Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiolog
 <br>[RadiologyFeatureExtraction](https://github.com/ABMI/RadiologyFeatureExtraction)
 
 
-#PACS 데이터 이관 회의
+PACS 데이터 이관 회의
 
 ### [2019년 4월 23일 회의자료](https://github.com/ABMI/Radiology-CDM/wiki/2019%EB%85%84-4%EC%9B%94-13%EC%9D%BC-%ED%9A%8C%EC%9D%98-%EA%B2%B0%EA%B3%BC)
