@@ -39,6 +39,7 @@ Welcome to Radiology Common Data Model Wiki! This wiki is a copy of the Radiolog
 **PACS 데이터 이관**
 <br>
 <br>[2019년 4월 13일 회의결과](https://github.com/ABMI/Radiology-CDM/wiki/2019%EB%85%84-4%EC%9B%94-13%EC%9D%BC-%ED%9A%8C%EC%9D%98-%EA%B2%B0%EA%B3%BC)
+<br>[2019년 9월 3일 회의결과](https://github.com/ABMI/Radiology-CDM/wiki/2019%EB%85%84-9%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EC%9D%98-%EA%B2%B0%EA%B3%BC)
 <br>[PACS 데이터 이관 인계 문서](https://github.com/ABMI/Radiology-CDM/wiki/PACS-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%9D%B4%EA%B4%80-%EC%9D%B8%EA%B3%84-%EB%AC%B8%EC%84%9C)
 
 <br />
